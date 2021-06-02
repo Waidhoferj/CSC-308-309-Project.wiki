@@ -8,11 +8,11 @@ When the testing file is run:
 
 Backend coverage report (using coverage.py package: https://coverage.readthedocs.io/en/coverage-5.5/):
 
-`Name                                                                                                                          Stmts   Miss  Cover`
-`_________________________________________________________________________________________________________________________________________________`
-`api_types.py                                                                                                                     45      0   100%`
-`models.py                                                                                                                        69      0   100%`
-`mutations.py                                                                                                                    388    101    74%`
-`schema.py                                                                                                                        31      0   100%`
+| Name | Stmts | Miss | Cover |
+| ------------- | ------------- | ------------- | ------------- |
+| api_types.py | 45  | 0  | 100% |
+| models.py | 69 | 0 | 100% |
+| mutations.py | 388 | 101 | 74% |
+| schema.py | 31 | 0 | 100% |
 
-`In creating the mock database, all of the api_types.py, models.py, and schema.py files are covered. We are missing coverage for 26% of the mutations.py. This means that we check most of the functionality of our backend with some special cases missing. With that said, in our current version we have not been able to trigger any backend bugs from the frontend.`
+In creating the mock database, all of the api_types.py, models.py, and schema.py files are covered. We are missing coverage for 26% of the mutations.py. This means that we check most of the functionality of our backend with some special cases missing. With that said, in our current version we have not been able to trigger any backend bugs from the frontend.
