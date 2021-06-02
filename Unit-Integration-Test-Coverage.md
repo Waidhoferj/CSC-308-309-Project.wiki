@@ -1,4 +1,4 @@
-``Backend testing file: backend/testing.py
+Backend testing file: backend/testing.py
 
 Tests are run by running the main function in testing.py.
 When the testing file is run:
@@ -16,4 +16,4 @@ mutations.py                                                                    
 schema.py                                                                                                                        31      0   100%
 
 In creating the mock database, all of the api_types.py, models.py, and schema.py files are covered. We are missing coverage for 26% of the mutations.py. This means that we check most of the functionality of our backend with some special cases missing. With that said, in our current version we have not been able to trigger any backend bugs from the frontend.
-'
+`
